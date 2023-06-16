@@ -7,7 +7,7 @@ This site will provide step by step instructions on how to configure DonkeyCar s
 ***
 
 ## Raspberry Pi
-1. OS and Configuration
+1. [OS & Configuration](https://github.com/jetbotml/DonkeyCar2023/wiki/Raspberry-Pi:-OS-and-Configuration)
     * Flash OS - Raspian Legacy (Buster)
     * Configure Pi
 1. DonkeyCar
