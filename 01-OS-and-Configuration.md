@@ -16,7 +16,7 @@ sudo raspi-config
 
 ### Additional Software
 
-sudo apt install awscli
+sudo apt install awscli -y
 
 sudo apt install chromium-browser -y
 
