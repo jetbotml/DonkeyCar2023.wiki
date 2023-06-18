@@ -13,3 +13,11 @@ sudo raspi-config
 * enable Interfacing Options - SSH (optional)
 * enable Interfacing Options - I2C
 * select Advanced Options - Expand Filesystem so you can use your whole sd-card storage
+
+### Additional Software
+
+sudo apt install awscli
+
+sudo apt install chromium-browser -y
+
+sudo apt-get install zip unzip -y
