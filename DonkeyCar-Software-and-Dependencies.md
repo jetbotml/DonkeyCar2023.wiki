@@ -6,12 +6,32 @@ Install Dependencies
 `sudo apt-get install libilmbase-dev libopenexr-dev libgstreamer1.0-dev libjasper-dev libwebp-dev libatlas-base-dev libavcodec-dev libavformat-dev libswscale-dev libqtgui4 libqt4-test -y`
 
 Setup Virtual Environment
-`python3 -m virtualenv -p python3 env --system-site-packages
-echo "source ~/env/bin/activate" >> ~/.bashrc
-source ~/.bashrc`
+
+`python3 -m virtualenv -p python3 env --system-site-packages`
+`echo "source ~/env/bin/activate" >> ~/.bashrc`
+`source ~/.bashrc`
 
 Install DonkeyCar Python Code
 
+`mkdir projects`
+`cd projects`
+`git clone https://github.com/autorope/donkeycar`
+`cd donkeycar`
+`git fetch --all --tags -f`
+`latestTag=$(git describe --tags `git rev-list --tags --max-count=1`)`
+`git checkout $latestTag`
+`pip install -e .[pi]`
+`pip install https://github.com/lhelontra/tensorflow-on-arm/releases/download/v2.2.0/tensorflow-2.2.0-cp37-none-linux_armv7l.whl`
 
 
 Install OpenCV
+
+`sudo apt install python3-opencv`
+
+
+
+`python -c "import tensorflow; print(tensorflow.__version__)"`
+`python -c "import cv2"`
+
+
+
