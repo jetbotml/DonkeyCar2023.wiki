@@ -14,3 +14,6 @@ Installing the Chromium Browser on the Raspberry Pi
 sudo apt install chromium-browser -y
 
 sudo apt-get install zip unzip -y
+
+sudo piwiz
+
