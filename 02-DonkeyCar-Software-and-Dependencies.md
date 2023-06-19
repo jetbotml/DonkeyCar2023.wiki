@@ -22,11 +22,7 @@
 
 `cd donkeycar`
 
-`git fetch --all --tags -f`
-
-`latestTag=$(git describe --tags `git rev-list --tags --max-count=1`)`
-
-`git checkout $latestTag`
+`git checkout 4.5.0`
 
 `pip install -e .[pi]`
 
