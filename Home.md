@@ -16,6 +16,6 @@ This site will provide step by step instructions on how to configure DonkeyCar s
     * Install DonkeyCar Code
     * Install OpenCV
 ## AWS
-3. Setup User
+3. IAM User
 4. S3
 5. EC2
