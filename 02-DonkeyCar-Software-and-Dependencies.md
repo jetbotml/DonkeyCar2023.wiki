@@ -12,28 +12,9 @@
 
 `source ~/.bashrc`
 
-### Install DonkeyCar Python Code
-
-`mkdir projects`
-
-`cd projects`
-
-`git clone https://github.com/autorope/donkeycar`
-
-`cd donkeycar`
-
-`git checkout 4.5.0`
-
-`pip install -e .[pi]`
-
-`pip install https://github.com/lhelontra/tensorflow-on-arm/releases/download/v2.2.0/tensorflow-2.2.0-cp37-none-linux_armv7l.whl`
-
-`pip install protobuf==3.20.*`
-
 ### Install OpenCV
 
 `sudo apt install python3-opencv -y`
-
 
 `python -c "import tensorflow; print(tensorflow.__version__)"`
 
