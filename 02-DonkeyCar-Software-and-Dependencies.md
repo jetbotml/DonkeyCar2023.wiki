@@ -22,8 +22,6 @@
 
 `sudo apt install python3-opencv -y`
 
-`python -c "import tensorflow; print(tensorflow.__version__)"`
-
 `python -c "import cv2"`
 
 
