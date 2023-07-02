@@ -14,12 +14,12 @@
 
 ### Install DonkeyCar Python Code
 
-Select either 
-1. [WaveShare DonkeyCar 3.1.0](https://github.com/jetbotml/DonkeyCar2023/wiki/02.3.1.0-WaveShare-Branch-for-DonkeyCar-Software)
+**Select either**
+* [WaveShare DonkeyCar 3.1.0](https://github.com/jetbotml/DonkeyCar2023/wiki/02.3.1.0-WaveShare-Branch-for-DonkeyCar-Software)
 
-Or
+**Or**
 
-1. [autorope DonkeyCar 4.5.0](https://github.com/jetbotml/DonkeyCar2023/wiki/02.4.5.0-DonkeyCar-4.5.0-Software)
+* [autorope DonkeyCar 4.5.0](https://github.com/jetbotml/DonkeyCar2023/wiki/02.4.5.0-DonkeyCar-4.5.0-Software)
 
 ### Install OpenCV
 
