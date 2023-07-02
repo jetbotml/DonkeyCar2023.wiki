@@ -4,17 +4,9 @@
 * cd ~/mycar
 * donkey calibrate --channel 0 --bus=1
 * nano config.py
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/0f0d5dfe-9e5e-4c2b-aa85-30b908385bfc)
 
-`#STEERING`
-`STEERING_CHANNEL = 0            #channel on the 9685 pwm board 0-15`
-`STEERING_LEFT_PWM = 200         #pwm value for full left steering`
-`STEERING_RIGHT_PWM = 560        #pwm value for full right steering`
 
-`#THROTTLE`
-`THROTTLE_CHANNEL = 0            #channel on the 9685 pwm board 0-15`
-`THROTTLE_FORWARD_PWM = 4095     #pwm value for max forward throttle`
-`THROTTLE_STOPPED_PWM = 0        #pwm value for no movement`
-`THROTTLE_REVERSE_PWM = -4095    #pwm value for max reverse throttle`
 
 **Or**
 
