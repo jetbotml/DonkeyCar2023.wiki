@@ -27,5 +27,6 @@
 
 `python -c "import cv2"`
 
+### Create DonkeyCar App
 
-
+`donkey createcar --path ~/mycar`
