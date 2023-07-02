@@ -12,6 +12,12 @@
 
 `source ~/.bashrc`
 
+### Install DonkeyCar Python Code
+
+[WaveShare DonkeyCar 3.1.0](https://github.com/jetbotml/DonkeyCar2023/wiki/02.3.1.0-WaveShare-Branch-for-DonkeyCar-Software)
+
+[autorope DonkeyCar 4.5.0](https://github.com/jetbotml/DonkeyCar2023/wiki/02.4.5.0-DonkeyCar-4.5.0-Software)
+
 ### Install OpenCV
 
 `sudo apt install python3-opencv -y`
