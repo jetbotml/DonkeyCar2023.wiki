@@ -11,4 +11,8 @@
 
 **Or**
 
-* [autorope DonkeyCar 4.5.0](https://github.com/jetbotml/DonkeyCar2023/wiki/02.4.5.0-DonkeyCar-4.5.0-Software)
+* [See DonkeyCar 4.5.0 Calibrate](http://docs.donkeycar.com/guide/calibrate/)
+
+* nano ~/mycar/myconfig.py
+* donkey calibrate --channel 0
+* donkey calibrate --channel 1
