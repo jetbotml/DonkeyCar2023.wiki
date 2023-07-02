@@ -3,9 +3,9 @@
 * Follow Pi Wizard instruction to set location, keyboard, wifi, and get update
 
 Menu / Preferences / Raspberry Pi Configuration/ Interfaces
-enable Camera and I2C
-Click OK
-reboot
+* enable Camera and I2C
+* Click OK
+* reboot
 
 ### **OR ** If Raspian Legacy (Buster) **lite**
 * sudo apt-get update --allow-releaseinfo-change
