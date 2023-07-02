@@ -1,5 +1,5 @@
 **Select either**
-* [WaveShare Calibrate](https://www.waveshare.com/wiki/DonkeyCar_for_Pi-Calibrate_DonkeyCar)
+* [See WaveShare Calibrate](https://www.waveshare.com/wiki/DonkeyCar_for_Pi-Calibrate_DonkeyCar)
 
 * cd ~/mycar
 * donkey calibrate --channel 0 --bus=1
