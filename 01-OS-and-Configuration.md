@@ -19,6 +19,6 @@ reboot
 
 ### Additional Software
 
-sudo apt install awscli -y
-sudo apt install chromium-browser -y
-sudo apt-get install zip unzip -y
+* sudo apt install awscli -y
+* sudo apt install chromium-browser -y
+* sudo apt-get install zip unzip -y
