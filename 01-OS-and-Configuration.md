@@ -1,18 +1,23 @@
-### Flash OS - Raspian Legacy (Buster)
+### Flash OS - Raspian Legacy (Buster) Desktop
 
-* Follow Pi Wizard instruction to set location, keyboard, wifi, and get updates. 
+* Follow Pi Wizard instruction to set location, keyboard, wifi, and get update
+
+Menu / Preferences / Raspberry Pi Configuration/ Interfaces
+enable Camera and I2C
+Click OK
+reboot
+
+### **OR ** If Raspian Legacy (Buster) **lite**
 * sudo apt-get update --allow-releaseinfo-change
 * sudo apt-get upgrade
 
-### Configure Pi
-
 sudo raspi-config
-* change default password for pi
-* change hostname
 * enable Interfacing Options - Camera
-* enable Interfacing Options - SSH (optional)
 * enable Interfacing Options - I2C
 * select Advanced Options - Expand Filesystem so you can use your whole sd-card storage
+* + setup location, keyboard, wifi
+
+reboot
 
 ### Additional Software
 
