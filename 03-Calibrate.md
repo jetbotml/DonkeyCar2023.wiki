@@ -16,3 +16,5 @@
 * nano ~/mycar/myconfig.py
 * donkey calibrate --channel 0
 * donkey calibrate --channel 1
+
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/958c8228-6f3c-406e-9580-9f18eacc79b5)
