@@ -10,7 +10,7 @@
 
 
 
-> **Or**
+**Or**
 
 > [See DonkeyCar 4.5.0 Calibrate](http://docs.donkeycar.com/guide/calibrate/)
 
