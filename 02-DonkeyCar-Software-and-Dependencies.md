@@ -62,7 +62,7 @@ add self.camera.hflip = True
 
 `cd ~`
 
-### Optional Install OpenCV
+#### Optional Install OpenCV
 
 `sudo apt install python3-opencv -y`
 
