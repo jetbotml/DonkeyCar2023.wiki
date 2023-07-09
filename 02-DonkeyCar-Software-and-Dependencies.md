@@ -70,4 +70,6 @@ add self.camera.hflip = True
 
 ### Create DonkeyCar App
 
+`cd ~/projects/donkeycar`
+
 `donkey createcar --path ~/mycar`
