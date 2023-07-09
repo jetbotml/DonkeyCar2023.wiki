@@ -14,7 +14,7 @@
 
 `source ~/.bashrc`
 
-### Install DonkeyCar Python Code - WaveShare Branch for DonkeyCar Software 3.1
+### Install DonkeyCar Python Code - WaveShare Branch for DonkeyCar Software 3.1.0
 
 `mkdir projects`
 
