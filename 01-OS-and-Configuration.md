@@ -20,5 +20,6 @@ reboot
 ### Additional Software
 
 * sudo apt install awscli -y
+* sudo pip3 install --upgrade awscli
 * sudo apt install chromium-browser -y
 * sudo apt-get install zip unzip -y
