@@ -36,13 +36,11 @@ To let you find the screws easily, we make this diagram for reference. Note that
 11. Assemble the front-wheels combination. Put the servo wheel to servo, fix it by M3 screw. Fix the wheels by M2 screws and locknut and the triangle board.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/cd96af11-1779-4d9a-8145-0bdabe817b2b)
 
-
-
 12. Put standoffs for PiRacer expansion board and bumper. Put the EVA felt pad.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/33e110cc-9a0c-4eb7-9e22-ffe4f89adb0b)
 
 13. Set camera holder and antenna on PiRacer Expansion board, note that refer to the image below about the direction.
-![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/0fe8e33b-f517-447f-a13a-e6f1b317576a)
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/5c67f2b9-03fd-4629-8e00-b35d5e093225)
 
 14. Assemble batteries in the correct direction. Connect wires of motor and servo to PiRacer Expansion board.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/24e5176c-bf56-4a58-921c-968207cd91b8)
