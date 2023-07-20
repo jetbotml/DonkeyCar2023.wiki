@@ -21,5 +21,44 @@ To let you find the screws easily, we make this diagram for reference. Note that
 6. When you assemble the servo pull bar, please refer to the image below carefully. The pull bar is combined by two small ball joint and the short bar, Note that the two small ball should be perpendicular to each other. Fix servo wheel to the servo wheel holder by its own screws. Then fix the screw pull bar (the flat side) on the servo wheel holder by M2.5*12 screw and M2.5 locknut. Note that the groove of the servo wheel is toward outside.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/8d5f5345-c375-4de8-963e-fc53e34e74d0)
 
+7. Assemble the front-wheel pull bar. The front-wheel pull bard is combined by two bard joint (big) and the long bar. Then put the bearings in steering knuckle.
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/9818c59c-75ca-4589-96eb-b59d37aaa67b)
+
+8. Together the servo pull bard, front-wheel pull bard, and steering knuckles. The servo pull bar in on the top, and then the front-wheel pull bard, finally the knuckles. The bigger bearing should toward inside. Please refer to the image below carefully.
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/5e85cdae-19da-4772-b4fd-cfb904b08110)
+
+9. Fix wheel on the steering knuckle by M4 screws and locknut. Note that you cannot fix the wheel too tight or too loose. Please test if the wheel can run smoothly after fixing.
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/547a4205-1beb-49bd-92d6-40696228c80e)
+
+10. Set M3 standoffs for the front wheels.
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/3ff0dcae-93c5-4658-a63d-a7eb90f5f2bf)
+
+11. Assemble the front-wheels combination. Put the servo wheel to servo, fix it by M3 screw. Fix the wheels by M2 screws and locknut and the triangle board.
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/6d0fe1b4-3b49-433f-8703-949aab46cf32)
+
+12. Put standoffs for PiRacer expansion board and bumper. Put the EVA felt pad.
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/33e110cc-9a0c-4eb7-9e22-ffe4f89adb0b)
+
+13. Set camera holder and antenna on PiRacer Expansion board, note that refer to the image below about the direction.
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/0fe8e33b-f517-447f-a13a-e6f1b317576a)
+
+14. Assemble batteries in the correct direction. Connect wires of motor and servo to PiRacer Expansion board.
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/24e5176c-bf56-4a58-921c-968207cd91b8)
+
+15. Adjust the place of wires then fix PiRacer Expansion board on metal chassis. Fix the metal bumper by M3 screws.
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/a26850e2-66a2-4eff-9241-911d3cc592a1)
+
+16. Put the Raspberry Pi and fix.
+
+17. Mount camera to its holder by nylon screws. Note that the Acrylic board should be put between camera and the metal holder to avoid shorting. Set the 3D-printed motor enclosure on motors. Connect the Raspberry Pi to PiRacer Expansion board by 6PIN wires. You should connect 5V to 5V, 3.3V to 3.3V, please take care about it.
+
+
+
+
+
+
+
+
+
 
 
