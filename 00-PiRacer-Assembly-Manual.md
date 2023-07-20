@@ -34,7 +34,9 @@ To let you find the screws easily, we make this diagram for reference. Note that
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/3ff0dcae-93c5-4658-a63d-a7eb90f5f2bf)
 
 11. Assemble the front-wheels combination. Put the servo wheel to servo, fix it by M3 screw. Fix the wheels by M2 screws and locknut and the triangle board.
-![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/6d0fe1b4-3b49-433f-8703-949aab46cf32)
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/cd96af11-1779-4d9a-8145-0bdabe817b2b)
+
+
 
 12. Put standoffs for PiRacer expansion board and bumper. Put the EVA felt pad.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/33e110cc-9a0c-4eb7-9e22-ffe4f89adb0b)
