@@ -35,6 +35,7 @@ To let you find the screws easily, we make this diagram for reference. Note that
 
 11. Assemble the front-wheels combination. Put the servo wheel to servo, fix it by M3 screw. Fix the wheels by M2 screws and locknut and the triangle board.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/cd96af11-1779-4d9a-8145-0bdabe817b2b)
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/7d4ebd63-8fd9-4d60-9833-d8b23817f75f)
 
 12. Put standoffs for PiRacer expansion board and bumper. Put the EVA felt pad.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/33e110cc-9a0c-4eb7-9e22-ffe4f89adb0b)
@@ -48,7 +49,9 @@ To let you find the screws easily, we make this diagram for reference. Note that
 15. Adjust the place of wires then fix PiRacer Expansion board on metal chassis. Fix the metal bumper by M3 screws.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/98741c96-0170-47cb-8dea-87d654f9c83d)
 
-16. Put the Raspberry Pi and fix.
+16. Attach the Raspberry Pi to the PiRacer Expansion board
+
+
 
 17. Mount camera to its holder by nylon screws. Note that the Acrylic board should be put between camera and the metal holder to avoid shorting. Set the 3D-printed motor enclosure on motors. Connect the Raspberry Pi to PiRacer Expansion board by 6PIN wires. You should connect 5V to 5V, 3.3V to 3.3V, please take care about it.
 
