@@ -50,7 +50,8 @@ To let you find the screws easily, we make this diagram for reference. Note that
 15. Adjust the place of wires then fix PiRacer Expansion board on metal chassis. Fix the metal bumper by M3 screws.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/98741c96-0170-47cb-8dea-87d654f9c83d)
 
-16. Attach the Raspberry Pi to the PiRacer Expansion board
+16. Attach the Raspberry Pi to the PiRacer Expansion board. GPIO pins should be at the back of the car.
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/1c44742c-826d-45fe-a9a0-ee64a7c7384f)
 
 
 
