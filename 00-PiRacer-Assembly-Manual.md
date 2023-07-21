@@ -62,6 +62,7 @@ To let you find the screws easily, we make this diagram for reference. Note that
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/6a91fc7c-31c5-4ff0-8b20-9c76dcbb8538)
 
 19. Connect the Raspberry Pi to PiRacer Expansion board by 6PIN wires. You should connect 5V to 5V, 3.3V to 3.3V, please take care about it.
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/551dad27-b5c5-48b3-847a-b700f55a73f1)
 
 
 
