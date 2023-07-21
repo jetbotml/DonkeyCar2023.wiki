@@ -46,11 +46,11 @@ conda activate donkey
 
 cd ~/mycar
 
-aws s3 cp s3://AWSBucketName/datadate.zip ~/mycar
+aws s3 cp s3://AWSBucketName/data-date.zip ~/mycar
 
-unzip datadate.zip
+unzip data-date.zip
 
-python ~/mycar/manage.py train --tub ~/mycar/data/tub folder name --model ~/mycar/models/model-date.h5
+python ~/mycar/manage.py train --tub ~/mycar/data/tub-folder-name --model ~/mycar/models/model-date.h5
 
 zip -r model-date.zip models
 
