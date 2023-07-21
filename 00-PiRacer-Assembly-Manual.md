@@ -51,7 +51,8 @@ To let you find the screws easily, we make this diagram for reference. Note that
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/98741c96-0170-47cb-8dea-87d654f9c83d)
 
 16. Attach the Raspberry Pi to the PiRacer Expansion board. GPIO pins should be at the back of the car.
-![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/1c44742c-826d-45fe-a9a0-ee64a7c7384f)
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/97b69abe-e38d-4931-911d-0eddf9651ca3)
+
 
 
 
