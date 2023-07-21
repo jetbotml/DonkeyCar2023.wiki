@@ -33,7 +33,7 @@ To let you find the screws easily, we make this diagram for reference. Note that
 10. Set M3 standoffs for the front wheels.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/3ff0dcae-93c5-4658-a63d-a7eb90f5f2bf)
 
-11. Assemble the front-wheels combination. Put the servo wheel to servo, fix it by M3 screw. Fix the wheels by M2 screws and locknut and the triangle board.
+11. Assemble the front-wheels combination. Put the servo wheel to servo, fix it by M3 screw. Fix the wheels by M2 screws and locknut and the triangle board. The front wheels should be strait forward. Adjust the long pull bar if needed. 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/cd96af11-1779-4d9a-8145-0bdabe817b2b)
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/7d4ebd63-8fd9-4d60-9833-d8b23817f75f)
 
