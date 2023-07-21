@@ -1,7 +1,10 @@
 ### **TRAIN**
 
+**login to server**
 
-**Clean out data and models**
+ssh -i keyname.pem ubuntu@XXX.XXX.XXX.XXX
+
+**Clean out data and models folders**
 
 sudo rm -r ~/mycar/data
 
