@@ -15,6 +15,9 @@ Storage (volumes)
  
 
 ***
+**login to server**
+
+ssh -i keyname.pem ubuntu@XXX.XXX.XXX.XXX
 
 sudo apt install zip unzip -y
 
@@ -22,14 +25,12 @@ curl " https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zi
 
 aws configure
 
-
 ***
 
-**TRAIN**
+### **TRAIN**
 
-conda activate donkey
 
-cd ~/mycar
+**Clean out data and models**
 
 sudo rm -r ~/mycar/data
 
@@ -38,6 +39,12 @@ mkdir ~/mycar/data
 sudo rm -r ~/mycar/models
 
 mkdir ~/mycar/models
+
+**Build model**
+
+conda activate donkey
+
+cd ~/mycar
 
 aws s3 cp s3://AWSBucketName/datadate.zip ~/mycar
 
