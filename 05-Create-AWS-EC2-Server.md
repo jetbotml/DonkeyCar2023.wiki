@@ -1,28 +1,56 @@
-Ubuntu
+Canonical, Ubuntu, 22.04 LTS, amd64 jammy image build on 2023-05-16
 
+Software Image (AMI)
+Canonical, Ubuntu, 22.04 LTS, amd64 jammy image build on 2023-05-16
+ami-053b0d53c279acc90
+ 
+Virtual server type (instance type)
+c6i.xlarge
+ 
+Firewall (security group)
+New security group
+ 
+Storage (volumes)
+1 volume(s) - 100 GiB (gp3)
+ 
 
 ***
 
-
 sudo apt install zip unzip -y
 
-python3 -m pip install awscli
+curl " https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip" unzip awscliv2.zip sudo ./aws/install
 
 aws configure
 
 
 ***
 
+**TRAIN**
 
-aws s3 cp s3://sdfgsdgs/data.zip /home/ubuntu/mycar
+conda activate donkey
 
-unzip data.zip
+cd ~/mycar
 
-donkey train --tub /home/ubuntu/mycar/data  --model /home/ubuntu/mycar/models/model.h5
+sudo rm -r ~/mycar/data
 
-zip -r models.zip models
+mkdir ~/mycar/data
 
-aws s3 cp models.zip s3://
+sudo rm -r ~/mycar/models
+
+mkdir ~/mycar/models
+
+aws s3 cp s3://AWSBucketName/datadate.zip ~/mycar
+
+unzip datadate.zip
+
+python ~/mycar/manage.py train --tub ~/mycar/data/tub folder name --model ~/mycar/models/model-date.h5
+
+zip -r model-date.zip models
+
+aws s3 cp model-date.zip s3://AWSBucketName
+ 
+conda deactivate
+
 
  
 
