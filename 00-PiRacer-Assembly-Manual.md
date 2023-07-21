@@ -51,8 +51,7 @@ To let you find the screws easily, we make this diagram for reference. Note that
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/98741c96-0170-47cb-8dea-87d654f9c83d)
 
 16. Attach the Raspberry Pi to the PiRacer Expansion board. GPIO pins should be at the back of the car.
-![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/3745689f-16a7-4bbb-a526-131375288b69)
-
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/6a91fc7c-31c5-4ff0-8b20-9c76dcbb8538)
 
 17. Mount camera to its holder by nylon screws. Note that the Acrylic board should be put between camera and the metal holder to avoid shorting. Set the 3D-printed motor enclosure on motors. Connect the Raspberry Pi to PiRacer Expansion board by 6PIN wires. You should connect 5V to 5V, 3.3V to 3.3V, please take care about it.
 
