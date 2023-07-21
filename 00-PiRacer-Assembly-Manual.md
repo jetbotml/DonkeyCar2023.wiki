@@ -70,8 +70,7 @@ To let you find the screws easily, we make this diagram for reference. Note that
 
 **WARNING **
 > Make sure the Raspberry Pi is not powered when connecting the 6 pin wires. Also do not power the Raspberry Pi through the USB-C (external power) while it is powered by the PiRacer Expansion board.
-
-    ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/3055f392-2f8a-483f-ac40-dd01c93db397)
+> ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/3055f392-2f8a-483f-ac40-dd01c93db397)
 
 You should connect 5V to 5V, 3.3V to 3.3V, please be careful.
     ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/6e3a345d-a27b-4936-9687-dd7270855698)
