@@ -10,9 +10,9 @@ Note: Do not use the M3*8. It is longer and might damage the motor.
 First, inset the black screw into the coupler. Then add the coupler to the wheel. You may to press the coupler into the wheel, then secure using M4*8 screw.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/6740e0bd-4d94-4c48-94f3-a503b6d4deb9)
 
-## 3. Assemble the wheels. Turn it tightly with the Black screw. You should turn the screw by the longer side of the little spanner.
-
-![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/c63d68f1-6414-428f-ae61-fe7515b59a46)
+## 3. Assemble the wheels. 
+Turn it tightly with the Black screw. The black screw secures the coupler to the flat side of the axel.
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/32ea9491-35d3-411c-8c79-df330cbe1345)
 
 ## 4. Mount the servo holder on metal chassis.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/f10bf95a-d69e-4b65-addf-b92be072f845)
