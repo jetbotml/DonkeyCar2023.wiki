@@ -6,8 +6,9 @@ To let you find the screws easily, we make this diagram for reference. Note that
 ## 1. Fixing the motors to metal chassis with screw M3*6. Note that you cannot replace the M3*6 screws by longer screw, otherwise the motor cannot work.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/465a0e99-5425-4d00-a227-f418bd15094f)
 
-## 2. Put the coupler to wheels. You may need to hit it into the wheel by tools and fix it by M4*8 screw.
-![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/3a92fcc2-3897-4158-ae95-5a79738a9590)
+## 2. Add the coupler to wheels. 
+First, inset the black screw into the coupler. Then add the coupler to the wheel. You may to press the coupler into the wheel, then secure using M4*8 screw.
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/6740e0bd-4d94-4c48-94f3-a503b6d4deb9)
 
 ## 3. Assemble the wheels. Turn it tightly with the Black screw. You should turn the screw by the longer side of the little spanner.
 
