@@ -11,7 +11,7 @@ First, insert the black screw into the coupler. Then add the coupler to the whee
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/6740e0bd-4d94-4c48-94f3-a503b6d4deb9)
 
 ## 3. Assemble the wheels. 
-Turn it tightly with the Black screw. The black screw secures the coupler to the flat side of the axel.
+Tighten the black screw to secure the coupler to the flat side of the axel.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/32ea9491-35d3-411c-8c79-df330cbe1345)
 
 ## 4. Mount the servo holder on metal chassis.
