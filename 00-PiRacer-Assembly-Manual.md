@@ -17,7 +17,7 @@ Tighten the black screw to secure the coupler to the flat side of the axel.
 ## 4. Mount the servo holder on metal chassis.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/f10bf95a-d69e-4b65-addf-b92be072f845)
 
-## 5. Set servo on the holder and fix it by screws and nuts. Please make sure that you put the sever in the correct way.
+## 5. Attach the servo on the holder and using the screws and nuts. Please make sure that you put the servo in correctly.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/77e25d6d-af82-4c0d-8bbe-0dd0d70886bc)
 
 ## 6. When you assemble the servo pull bar, please refer to the image below carefully. The pull bar is combined by two small ball joint and the short bar, Note that the two small ball should be perpendicular to each other. Fix servo wheel to the servo wheel holder by its own screws. Then fix the screw pull bar (the flat side) on the servo wheel holder by M2.5*12 screw and M2.5 locknut. Note that the groove of the servo wheel is toward outside.
