@@ -10,7 +10,7 @@ To let you find the screws easily, we make this diagram for reference. Note that
    ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/3a92fcc2-3897-4158-ae95-5a79738a9590)
 
 ## 3. Assemble the wheels. Turn it tightly with the Black screw. You should turn the screw by the longer side of the little spanner.
-   ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/74cf05e2-208a-40ae-9937-fa96f999d9d7)
+    ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/c63d68f1-6414-428f-ae61-fe7515b59a46)
 
 ## 4. Mount the servo holder on metal chassis.
    ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/f10bf95a-d69e-4b65-addf-b92be072f845)
