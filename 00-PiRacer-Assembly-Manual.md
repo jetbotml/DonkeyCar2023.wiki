@@ -7,7 +7,7 @@ Note: Do not use the M3*8. It is longer and might damage the motor.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/465a0e99-5425-4d00-a227-f418bd15094f)
 
 ## 2. Add the coupler to wheels. 
-First, inset the black screw into the coupler. Then add the coupler to the wheel. You may to press the coupler into the wheel, then secure using M4*8 screw.
+First, insert the black screw into the coupler. Then add the coupler to the wheel. You may to press the coupler into the wheel, then secure using M4*8 screw.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/6740e0bd-4d94-4c48-94f3-a503b6d4deb9)
 
 ## 3. Assemble the wheels. 
