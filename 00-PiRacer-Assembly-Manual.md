@@ -54,7 +54,7 @@ Make sure the servo is in correctly.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/98741c96-0170-47cb-8dea-87d654f9c83d)
 
 ## 16. Mount camera to its holder by nylon screws. Note that the Acrylic board should be put between camera and the metal holder to avoid shorting.
-![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/7fa97f4e-74ff-422f-bcd2-9d6d9e77e760)
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/0c924f00-a1e4-4c9a-9ee4-b56a84639cea)
 
 ## 17. Set the 3D-printed motor enclosure on motors. 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/623cd9f3-a9f4-47e6-858d-37d498f7989b)
