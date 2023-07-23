@@ -53,8 +53,9 @@ Make sure the servo is in correctly.
 ## 15. Adjust the place of wires then fix PiRacer Expansion board on metal chassis. Fix the metal bumper by M3 screws.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/98741c96-0170-47cb-8dea-87d654f9c83d)
 
-## 16. Mount camera to its holder by nylon screws. Note that the Acrylic board should be put between camera and the metal holder to avoid shorting.
-![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/0c924f00-a1e4-4c9a-9ee4-b56a84639cea)
+## 16. Mount camera to its holder using the nylon screws. 
+Note: The Acrylic board should be between camera and the metal holder to avoid shorting.
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/99de3a11-da36-4e71-a3ab-e54611bb2bfa)
 
 ## 17. Set the 3D-printed motor enclosure on motors. 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/623cd9f3-a9f4-47e6-858d-37d498f7989b)
