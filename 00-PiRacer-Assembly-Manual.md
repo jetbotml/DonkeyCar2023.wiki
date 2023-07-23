@@ -50,7 +50,7 @@ Make sure the servo is in correctly.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/33e110cc-9a0c-4eb7-9e22-ffe4f89adb0b)
 
 ## 13. Attach the camera holder to PiRacer Expansion board. 
-![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/b2d62f51-7499-4ef2-9b53-7def1c0f37f4)
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/a5457fe5-2a38-4cbe-a702-ae2b71928b07)
 
 ## 14. Insert the batteries in the correct direction. Connect the wires of the motors and servo to PiRacer Expansion board.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/24e5176c-bf56-4a58-921c-968207cd91b8)
