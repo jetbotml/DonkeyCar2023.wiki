@@ -49,10 +49,10 @@ Make sure the servo is in correctly.
 ## 12. Put standoffs for PiRacer expansion board and bumper. Put the EVA felt pad.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/33e110cc-9a0c-4eb7-9e22-ffe4f89adb0b)
 
-## 13. Set camera holder and antenna on PiRacer Expansion board, note that refer to the image below about the direction.
+## 13. Attach the camera holder to PiRacer Expansion board.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/5c67f2b9-03fd-4629-8e00-b35d5e093225)
 
-## 14. Assemble batteries in the correct direction. Connect wires of motor and servo to PiRacer Expansion board.
+## 14. Insert the batteries in the correct direction. Connect the wires of the motors and servo to PiRacer Expansion board.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/24e5176c-bf56-4a58-921c-968207cd91b8)
 
 ## 15. Adjust the place of wires then fix PiRacer Expansion board on metal chassis. Fix the metal bumper by M3 screws.
