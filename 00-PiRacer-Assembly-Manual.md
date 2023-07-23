@@ -57,8 +57,9 @@ Make sure the servo is in correctly.
 Note: The Acrylic board should be between camera and the metal holder to avoid shorting.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/99de3a11-da36-4e71-a3ab-e54611bb2bfa)
 
-## 17. Set the 3D-printed motor enclosure on motors. 
-![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/623cd9f3-a9f4-47e6-858d-37d498f7989b)
+## 17. Attach the 3D-printed motor enclosure on DC motors to cover them. 
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/3dc8f26c-e4c5-448b-ba97-db2e5d530083)
+
 
 ## 18. Power off the Raspberry Pi and disconnect the charger from the PiRacer Expansion board before proceeding. 
 
