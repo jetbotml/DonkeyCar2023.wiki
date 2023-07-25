@@ -26,10 +26,6 @@ The center should be half way between the left and right.  example:
 > right 560
 > center will be 380
 
-1. Find the center PWM setting
-2. Find the left PWM setting 
-3. Find the right PWM setting
-
 To Do: In a terminal window enter the following
 
 `cd ~/mycar`
@@ -37,6 +33,11 @@ To Do: In a terminal window enter the following
 `donkey calibrate --channel 0 --bus=1`
 
 Try values 300, 400, 500 and see how the steering changes. Figure out the max turn for left and right. Once you have the numbers, edit the config.py and update the values you found. 
+
+> #STEERING
+> STEERING_CHANNEL = 0            #channel on the 9685 pwm board 0-15
+> STEERING_LEFT_PWM = 230         #pwm value for full left steering
+> STEERING_RIGHT_PWM = 440        #pwm value for full right steering
 
 `nano config.py`
 
