@@ -19,25 +19,24 @@ The servo wheel holder should be aligned with the short pull bar at the top. Adj
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/cf6ba717-80d0-43d8-a794-04cad01baebf)
 
 ### Calibrate the servo software
-Here you are trying to find the left, center and right steering PWN for this car's servo.
-
-1. Find the center PWM setting
-2. Find the left PWM setting 
-3. Find the right PWM setting
+Find the the left, center and right steering PWM for this car's servo.
 
 The center should be half way between the left and right.  example:
 > Left 200
 > right 560
 > center will be 380
 
+1. Find the center PWM setting
+2. Find the left PWM setting 
+3. Find the right PWM setting
 
-In a terminal window enter the following
+To Do: In a terminal window enter the following
 
 `cd ~/mycar`
 
 `donkey calibrate --channel 0 --bus=1`
 
-Try values 300, 400, 500 and see how the steering changes. Figure out the max turn for left and right. Once you have the number, edit the config.py and update the values you found. 
+Try values 300, 400, 500 and see how the steering changes. Figure out the max turn for left and right. Once you have the numbers, edit the config.py and update the values you found. 
 
 `nano config.py`
 
