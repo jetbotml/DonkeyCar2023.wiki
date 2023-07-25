@@ -19,7 +19,7 @@ The servo wheel holder should be aligned with the short pull bar at the top. Adj
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/cf6ba717-80d0-43d8-a794-04cad01baebf)
 
 ### Calibrate the servo software
-Here you are trying to fine the left, center and right steering PWN for this car's servo.
+Here you are trying to find the left, center and right steering PWN for this car's servo.
 
 1. Find the center PWM setting
 2. Find the left PWM setting 
