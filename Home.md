@@ -4,9 +4,3 @@ This site will provide step by step instructions on how to configure DonkeyCar s
 * http://docs.donkeycar.com/guide/robot_sbc/setup_raspberry_pi/
 * https://www.waveshare.com/wiki/DonkeyCar_for_Pi-Setup_Raspberry_Pi
 
-***
-
-## Raspberry Pi
-1. [OS & Configuration](https://github.com/jetbotml/DonkeyCar2023/wiki/01-OS-and-Configuration)
-    * Flash OS - Raspian Legacy (Buster)
-    * Configure Pi
