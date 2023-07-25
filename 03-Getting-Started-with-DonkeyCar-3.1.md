@@ -3,7 +3,7 @@
 ### Create DonkeyCar App
 This will create a folder called mycar with all the python code needed to drive the car.
 
-`donkey createcar`
+    donkey createcar
 
 ### Calibrate the front steering
 [See WaveShare Calibrate](https://www.waveshare.com/wiki/DonkeyCar_for_Pi-Calibrate_DonkeyCar)
@@ -28,9 +28,8 @@ The center should be half way between the left and right.  example:
 
 To Do: In a terminal window enter the following
 
-`cd ~/mycar`
-
-`donkey calibrate --channel 0 --bus=1`
+    cd ~/mycar
+    donkey calibrate --channel 0 --bus=1
 
 Try values 300, 400, 500 and see how the steering changes. Figure out the max turn for left and right. Once you have the numbers, edit the config.py and update the values you found. 
 
@@ -39,7 +38,7 @@ Try values 300, 400, 500 and see how the steering changes. Figure out the max tu
     STEERING_LEFT_PWM = 230         #pwm value for full left steering
     STEERING_RIGHT_PWM = 440        #pwm value for full right steering
 
-`nano config.py`
+    nano config.py
 
 The throttle should be set correctly as below
 
