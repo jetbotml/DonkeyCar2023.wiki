@@ -50,7 +50,7 @@ The throttle should be set correctly as below
 
 
 
-### Install Service of OLED Display
+### Install OLED Display Service 
 
     cd ~
     git clone https://github.com/waveshare/pi-display
