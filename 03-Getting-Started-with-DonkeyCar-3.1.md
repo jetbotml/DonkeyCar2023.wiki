@@ -23,16 +23,28 @@ Here you are trying to fine the left, center and right steering PWN for this car
 
 1. Find the center PWM setting
 2. Find the left PWM setting 
+3. Find the right PWM setting
+
+The center should be half way between the left and right.  example:
+> Left 200
+> right 560
+> center will be 380
+
+
+In a terminal window enter the following
 
 `cd ~/mycar`
 
 `donkey calibrate --channel 0 --bus=1`
 
-
+Try values 300, 400, 500 and see how the steering changes. Figure out the max turn for left and right. Once you have the number, edit the config.py and update the values you found. 
 
 `nano config.py`
 
+The throttle should be set correctly as below
+
 > ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/0f0d5dfe-9e5e-4c2b-aa85-30b908385bfc)
+
 
 
 ### Install Service of OLED Display
