@@ -8,6 +8,13 @@ This will create a folder called mycar with all the python code needed to drive 
 ### Calibrate the front steering
 [See WaveShare Calibrate](https://www.waveshare.com/wiki/DonkeyCar_for_Pi-Calibrate_DonkeyCar)
 
+To make sure that the DonkeyCar can drive straight and make the needed turns around the track, the care hardware and software need to be calibrated. 
+
+The front wheels should be straight forward and the servo wheel holder is aligned with the short pull bar at the top. Adjust the pull bars if needed.
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/ff1e4eea-1b23-4cf7-a8c6-a9483289c55c)
+
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/cf6ba717-80d0-43d8-a794-04cad01baebf)
+
 `cd ~/mycar`
 
 `donkey calibrate --channel 0 --bus=1`
