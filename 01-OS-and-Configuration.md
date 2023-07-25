@@ -19,7 +19,16 @@ reboot
 
 ### Additional Software
 
-    sudo apt install awscli -y
-    sudo pip3 install --upgrade awscli
     sudo apt install chromium-browser -y
     sudo apt-get install zip unzip -y
+    sudo update-alternatives --install /usr/bin/python python $(which python2) 1
+    sudo update-alternatives --install /usr/bin/python python $(which python3) 2
+    sudo update-alternatives --config python
+
+
+AWS
+
+    sudo apt install awscli -y
+    sudo pip3 install --upgrade awscli
+    sudo pip3 install boto3
+
