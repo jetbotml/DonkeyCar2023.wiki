@@ -10,10 +10,3 @@ This site will provide step by step instructions on how to configure DonkeyCar s
 1. [OS & Configuration](https://github.com/jetbotml/DonkeyCar2023/wiki/01-OS-and-Configuration)
     * Flash OS - Raspian Legacy (Buster)
     * Configure Pi
-1. [DonkeyCar](https://github.com/jetbotml/DonkeyCar2023/wiki/02-DonkeyCar-Software-and-Dependencies)
-    * Install Dependencies
-    * Setup Virtual Environment
-    * Install DonkeyCar Code
-    * Install OpenCV
-## AWS
-[EC2](https://github.com/jetbotml/DonkeyCar2023/wiki/05-EC2)
