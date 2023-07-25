@@ -23,7 +23,9 @@ Find the the left, center and right steering PWM for this car's servo.
 
 The center should be half way between the left and right.  example:
 > Left 200
+
 > right 560
+
 > center will be 380
 
 To Do: In a terminal window enter the following
