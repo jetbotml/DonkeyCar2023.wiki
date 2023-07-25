@@ -7,9 +7,9 @@
 > * Click OK and reboot
 
 ### **OR ** If Raspian Legacy (Buster) **lite**
-* sudo apt-get update --allow-releaseinfo-change
-* sudo apt-get upgrade
-* sudo raspi-config
+    sudo apt-get update --allow-releaseinfo-change
+    sudo apt-get upgrade
+    sudo raspi-config
 > * enable Interfacing Options - Camera
 > * enable Interfacing Options - I2C
 > * select Advanced Options - Expand Filesystem so you can use your whole sd-card storage
@@ -19,7 +19,7 @@ reboot
 
 ### Additional Software
 
-* sudo apt install awscli -y
-* sudo pip3 install --upgrade awscli
-* sudo apt install chromium-browser -y
-* sudo apt-get install zip unzip -y
+    sudo apt install awscli -y
+    sudo pip3 install --upgrade awscli
+    sudo apt install chromium-browser -y
+    sudo apt-get install zip unzip -y
