@@ -4,29 +4,30 @@ Original Instruction - https://www.waveshare.com/wiki/PiRacer_Assembly_Manual
 
 
 ## Screws/standoffs diagram
-To let you find the screws easily, we make this diagram for reference. Note that the screws come with servo wheel are not listed here.
+Diagram for reference. Note that the screws that come with servo wheel are not listed here.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/9fa0dce4-0b85-4b10-b312-b60d26f42d89)
 
-## 1. Attach the motors to metal chassis with screw M3*6. 
+## 1. Attach the motors to metal chassis 
 Note: Do not use the M3*8. It is longer and might damage the motor.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/465a0e99-5425-4d00-a227-f418bd15094f)
 
-## 2. Add the coupler to wheels. 
-First, insert the black screw into the coupler. Then add the coupler to the wheel. You may to press the coupler into the wheel. Secure the coupler to the wheel using M4*8 screw.
+## 2. Add couplers to wheels
+First, insert the black screw into the coupler. Then add the coupler to the wheel. You may need to press the coupler into the wheel. Secure the coupler to the wheel using M4*8 screw.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/6740e0bd-4d94-4c48-94f3-a503b6d4deb9)
 
-## 3. Assemble the wheels. 
+## 3. Assemble the wheels
 Tighten the black screw to secure the coupler to the flat side of the axel.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/32ea9491-35d3-411c-8c79-df330cbe1345)
 
-## 4. Mount the servo holder on metal chassis.
+## 4. Mount the servo holder on metal chassis
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/f10bf95a-d69e-4b65-addf-b92be072f845)
 
 ## 5. Attach the servo on the holder and using the screws and nuts. 
-Make sure the servo is in correctly.
+Make sure the servo is in correctly. The outer shaft should be in the center. 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/77e25d6d-af82-4c0d-8bbe-0dd0d70886bc)
 
-## 6. When you assemble the servo pull bar, please refer to the image below carefully. The pull bar is combined by two small ball joint and the short bar, Note that the two small ball should be perpendicular to each other. Fix servo wheel to the servo wheel holder by its own screws. Then fix the screw pull bar (the flat side) on the servo wheel holder by M2.5*12 screw and M2.5 locknut. Note that the groove of the servo wheel is toward outside.
+## 6. Assemble the servo pull bar. 
+The pull bar is combined by using two small ball joint and the short bar. The two small ball should be perpendicular to each other. Attach the servo wheel (horn) to the servo wheel holder using the screws that came with the servo wheel. Then attach flat ball joint to the servo wheel holder. Note that the groove of the servo wheel is toward outside.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/8d5f5345-c375-4de8-963e-fc53e34e74d0)
 
 ## 7. Assemble the front-wheel pull bar. The front-wheel pull bard is combined by two bard joint (big) and the long bar. Then put the bearings in steering knuckle.
