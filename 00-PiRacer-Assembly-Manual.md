@@ -5,18 +5,22 @@ Original Instruction - https://www.waveshare.com/wiki/PiRacer_Assembly_Manual
 
 ## Screws/standoffs diagram
 Diagram for reference. Note that the screws that come with servo wheel are not listed here.
+
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/9fa0dce4-0b85-4b10-b312-b60d26f42d89)
 
 ## 1. Attach the motors to metal chassis 
 Note: Do not use the M3*8. It is longer and might damage the motor.
+
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/465a0e99-5425-4d00-a227-f418bd15094f)
 
 ## 2. Add couplers to wheels
 First, insert the black screw into the coupler. Then add the coupler to the wheel. You may need to press the coupler into the wheel. Secure the coupler to the wheel using M4*8 screw.
+
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/6740e0bd-4d94-4c48-94f3-a503b6d4deb9)
 
 ## 3. Assemble the wheels
 Tighten the black screw to secure the coupler to the flat side of the axel
+
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/32ea9491-35d3-411c-8c79-df330cbe1345)
 
 ## 4. Mount the servo holder on metal chassis
@@ -77,16 +81,20 @@ Note: The Acrylic board should be between camera and the metal holder to avoid s
 
 ## 19. Attach the Raspberry Pi to the PiRacer Expansion board
 GPIO pins should be at the back of the car.
+
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/6a91fc7c-31c5-4ff0-8b20-9c76dcbb8538)
 
 ## 21. Attach the camera ribbon cable to the Raspberry Pi camera input
 Blue side towards the Pi's USB ports.
+
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/77d815f2-42de-42ba-909a-71dc18cecd2b)
 
 ## **WARNING ** Make sure the Raspberry Pi is not powered when connecting the 6 pin wires
 Also do not power the Raspberry Pi through the USB-C (external power) while it is powered by the PiRacer Expansion board.
+
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/3055f392-2f8a-483f-ac40-dd01c93db397)
 
 ## 22. Connect the Raspberry Pi to the PiRacer Expansion board using the 6PIN wires 
 Match the red|red|black (5V|5V|ground) on the Pi GPIO and the black|red|red (gnd|5V|5V) on the PiRacer Expansion board.
+
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/c72f6233-1c1e-48c8-925a-46f01143a8f5)
