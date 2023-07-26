@@ -27,13 +27,15 @@ Make sure the servo is in correctly. The outer shaft should be in the center.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/77e25d6d-af82-4c0d-8bbe-0dd0d70886bc)
 
 ## 6. Assemble the servo pull bar. 
-The pull bar is combined by using two small ball joint and the short bar. The two small ball should be perpendicular to each other. Attach the servo wheel (horn) to the servo wheel holder using the screws that came with the servo wheel. Then attach flat ball joint to the servo wheel holder. Note that the groove of the servo wheel is toward outside.
+The pull bar is combined by using two ball joints, one flat and one ball, and the short bar. The two ball joints should be perpendicular to each other. Attach the servo wheel (horn) to the servo wheel holder using the screws that came with the servo wheel. Then attach flat ball joint to the servo wheel holder. Note that the groove of the servo wheel is toward outside.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/8d5f5345-c375-4de8-963e-fc53e34e74d0)
 
-## 7. Assemble the front-wheel pull bar. The front-wheel pull bard is combined by two bard joint (big) and the long bar. Then put the bearings in steering knuckle.
-![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/9818c59c-75ca-4589-96eb-b59d37aaa67b)
+## 7. Assemble the front-wheel pull bar and the steering knuckles
+The front-wheel pull bar is combined by using two ball joints and the long bar. Then put the bearings in the steering knuckles. Each knuckle needs a small and a large bearing. 
+Each ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/9818c59c-75ca-4589-96eb-b59d37aaa67b)
 
-## 8. Together the servo pull bard, front-wheel pull bard, and steering knuckles. The servo pull bar in on the top, and then the front-wheel pull bard, finally the knuckles. The bigger bearing should toward inside. Please refer to the image below carefully.
+## 8. Assemble the servo pull bard, front-wheel pull bard, and steering knuckles
+Attach the servo pull bar on the top, and then the front-wheel pull bar, and finally the knuckles. The larger bearing should towards the inside. 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/5e85cdae-19da-4772-b4fd-cfb904b08110)
 
 ## 9. Fix wheel on the steering knuckle by M4 screws and locknut. Note that you cannot fix the wheel too tight or too loose. Please test if the wheel can run smoothly after fixing.
