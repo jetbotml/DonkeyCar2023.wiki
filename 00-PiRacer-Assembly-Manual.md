@@ -32,16 +32,17 @@ The pull bar is combined by using two ball joints, one flat and one ball, and th
 
 ## 7. Assemble the front-wheel pull bar and the steering knuckles
 The front-wheel pull bar is combined by using two ball joints and the long bar. Then put the bearings in the steering knuckles. Each knuckle needs a small and a large bearing. 
-Each ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/9818c59c-75ca-4589-96eb-b59d37aaa67b)
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/9818c59c-75ca-4589-96eb-b59d37aaa67b)
 
-## 8. Assemble the servo pull bard, front-wheel pull bard, and steering knuckles
+## 8. Assemble the servo pull bard, front-wheel pull bard, and the steering knuckles
 Attach the servo pull bar on the top, and then the front-wheel pull bar, and finally the knuckles. The larger bearing should towards the inside. 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/5e85cdae-19da-4772-b4fd-cfb904b08110)
 
-## 9. Fix wheel on the steering knuckle by M4 screws and locknut. Note that you cannot fix the wheel too tight or too loose. Please test if the wheel can run smoothly after fixing.
+## 9. Attach the wheels on the steering knuckle. 
+The nut should be on the outer side of the wheel, opposite the knuckle. Make sure the wheel is not too tight or too loose. Test the wheel to make sure it can move freely.
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/547a4205-1beb-49bd-92d6-40696228c80e)
 
-## 10. Set M3 standoffs for the front wheels.
+## 10. Add the M3 standoffs for the front wheels
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/3ff0dcae-93c5-4658-a63d-a7eb90f5f2bf)
 
 ## 11. Assemble the front-wheels combination. Put the servo wheel to servo, fix it by M3 screw. Fix the wheels by M2 screws and locknut and the triangle board. The front wheels should be straight forward. Adjust the long pull bar if needed. 
