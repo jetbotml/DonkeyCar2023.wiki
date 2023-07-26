@@ -88,5 +88,5 @@ Also do not power the Raspberry Pi through the USB-C (external power) while it i
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/3055f392-2f8a-483f-ac40-dd01c93db397)
 
 ## 22. Connect the Raspberry Pi to the PiRacer Expansion board using the 6PIN wires 
-Match the red|red|black (ground|5V|5V) on the Pi GPIO and the red|red|black (5V|5V|gnd) on the PiRacer Expansion board.
-![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/6e3a345d-a27b-4936-9687-dd7270855698)
+Match the red|red|black (5V|5V|ground) on the Pi GPIO and the black|red|red (gnd|5V|5V) on the PiRacer Expansion board.
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/c72f6233-1c1e-48c8-925a-46f01143a8f5)
