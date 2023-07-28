@@ -29,13 +29,6 @@ Java 3.8.3 (run one at a time)
     sudo make -j 4
     sudo make altinstall
 
-enable alternatives
-
-    sudo update-alternatives --install /usr/bin/python python $(which python2) 1
-    sudo update-alternatives --install /usr/bin/python python $(which python3) 2
-    sudo update-alternatives --install /usr/bin/python python $(which python3.8) 3
-    sudo update-alternatives --config python
-
 Additional tools
 
     sudo apt install chromium-browser -y
