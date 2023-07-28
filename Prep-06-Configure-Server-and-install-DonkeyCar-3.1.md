@@ -18,8 +18,7 @@ Source - https://www.waveshare.com/wiki/DonkeyCar_for_Pi-Setup_Linux_PC
 
 **Clone souce codes of DonkeyCar from Github**
 
-git clone https://github.com/waveshare/donkeycar
-
+    git clone https://github.com/waveshare/donkeycar
     cd donkeycar
     git checkout master
 
