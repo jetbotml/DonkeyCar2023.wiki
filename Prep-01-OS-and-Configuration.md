@@ -20,6 +20,7 @@ reboot
 ### Additional Software
 
 Java 3.8.3 (run one at a time)
+
     sudo apt install build-essential libncurses5-dev libgdbm-dev libnss3-dev libssl-dev libreadline-dev libffi-dev -y
     wget https://www.python.org/ftp/python/3.8.3/Python-3.8.3.tgz
     tar -zxvf Python-3.8.3.tgz
@@ -29,16 +30,19 @@ Java 3.8.3 (run one at a time)
     sudo make altinstall
 
 enable alternatives
+
     sudo update-alternatives --install /usr/bin/python python $(which python2) 1
     sudo update-alternatives --install /usr/bin/python python $(which python3) 2
     sudo update-alternatives --install /usr/bin/python python $(which python3.8) 3
     sudo update-alternatives --config python
 
 Additional tools
+
     sudo apt install chromium-browser -y
     sudo apt-get install zip unzip -y
 
 AWS CLI
+
     sudo apt install awscli -y
     sudo pip3 install --upgrade awscli
     sudo pip3 install boto3
