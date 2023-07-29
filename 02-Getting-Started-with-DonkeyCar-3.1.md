@@ -5,8 +5,23 @@ This will create a folder called mycar with all the python code needed to drive 
 
     donkey createcar
 
+
+Calibration Safety 
+__Make sure your car is off the ground to prevent a runaway situation.__
+
+Use a small box like the on the Raspberry Pi came in. 
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/5fc7ecda-5134-4856-8866-35c1668128aa)
+
+
+
 ### Calibrate the front steering
 [See WaveShare Calibrate](https://www.waveshare.com/wiki/DonkeyCar_for_Pi-Calibrate_DonkeyCar)
+
+#### Calibration Safety 
+__Make sure your car is off the ground to prevent a runaway situation.__
+
+Use a small box like the on the Raspberry Pi came in. 
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/5fc7ecda-5134-4856-8866-35c1668128aa)
 
 To make sure that the DonkeyCar can drive straight and make the needed turns on the track, the car's hardware and software need to be calibrated. 
 
