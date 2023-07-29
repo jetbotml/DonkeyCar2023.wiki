@@ -13,7 +13,7 @@ Use a small box like the on the Raspberry Pi came in.
 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/922622af-f29e-4b51-b028-9c2be9e0dd24)
 
-[See WaveShare Calibrate](https://www.waveshare.com/wiki/DonkeyCar_for_Pi-Calibrate_DonkeyCar)
+[WaveShare Calibrate instructions](https://www.waveshare.com/wiki/DonkeyCar_for_Pi-Calibrate_DonkeyCar)
 
 To make sure that the DonkeyCar can drive straight and make the needed turns on the track, the car's hardware and software need to be calibrated. 
 
