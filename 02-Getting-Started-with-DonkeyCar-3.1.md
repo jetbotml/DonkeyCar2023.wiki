@@ -11,8 +11,6 @@ __Make sure your car is off the ground to prevent a runaway situation.__
 
 Use a small box like the on the Raspberry Pi came in. 
 
-![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/5fc7ecda-5134-4856-8866-35c1668128aa)
-
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/922622af-f29e-4b51-b028-9c2be9e0dd24)
 
 ### Calibrate the front steering
