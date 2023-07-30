@@ -37,9 +37,9 @@ Select Gamepad and set the throttle to 50% to start practicing. Test turns and s
 
 ## 2. Use the web browser joystick
 
-You will need to use a tablet or phone connected to the same wifi. Connect using the car's IP:8887
+You will need to use a tablet or phone connected to the same wifi. Connect to the car's web server using the car's IP:8887. The car should display the IP if the OLED Display Service was enabled in the last step. 
 
-Select Joystick (the joystick is the area labeled __click/touch to use joystic__) Use the joystick area to drive the car with your finger.
+Select Joystick (the joystick control area is labeled __click/touch to use joystic__) Use the joystick area to drive the car with your finger.
 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/b46ce6c5-7b64-4ae9-9934-0f9a038c7658)
 
