@@ -36,7 +36,7 @@ When you are ready to drive on the track, disconnect the monitor, place the car 
 
 ## 2. Use the web browser joystick
 
-You will need to use a tablet or phone connected to the same wifi. Connect to the car's web server using the car's IP:8887. The car should display the IP if the OLED Display Service was enabled in the last step. 
+You will need to use a tablet or phone connected to the same wifi. After starting the car, use a tablet or phone to connect to the car's web server using the car's IP:8887. The car should display its IP if the OLED Display Service was enabled in a previous step. 
 
 Select Joystick (the joystick control area is labeled __click/touch to use joystic__) Use the joystick area to drive the car with your finger.
 
