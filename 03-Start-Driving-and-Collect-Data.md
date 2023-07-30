@@ -21,6 +21,7 @@ URL: <your car's hostname.local>:8887
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/9fad24cf-4d97-4969-bdde-b9f36b04af3d)
 
 
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/39e4581c-0b24-4cd6-a136-9e122521f308)
 
 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/068ac515-148f-45a6-a8f1-ebb2baad0478)
