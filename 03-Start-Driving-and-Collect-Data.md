@@ -17,7 +17,7 @@ This script will start the drive loop in your car which includes a part that is 
 
 NOTE: When the car is started, a folder created under /mycar/data called tub_#_date to store the data for the session. The data is gathered when the throttle is engaged. To gather a clean dataset, best practice is to stop the "python manage.py drive" using __Contole + C__ and restart to begin the training with a new /mycar/data/tub. 
 
-There are 2 drive options
+# There are 2 drive options
 
 ## 1. Use the gamepad
 
