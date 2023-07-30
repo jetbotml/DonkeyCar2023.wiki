@@ -15,7 +15,7 @@ Use a something like the Raspberry Pi box.
 
 This script will start the drive loop in your car which includes a part that is a web server for you to control your car. You can now control your car from a web browser at the URL: <your car's hostname.local>:8887
 
-Open a browser and connect to the DonkeyCar Monitor - localhost:8887
+Open a browser and connect to the DonkeyCar Monitor at __localhost:8887__
 
 NOTE: When the car is started, a folder created under /mycar/data called tub_#_date to store the data for the session. The data is gathered when the throttle is engaged. To gather a clean dataset, best practice is to stop the "python manage.py drive" using __Contole + C__ and restart to begin the training with a new /mycar/data/tub. 
 
