@@ -42,7 +42,7 @@ Select Joystick (the joystick control area is labeled __click/touch to use joyst
 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/b46ce6c5-7b64-4ae9-9934-0f9a038c7658)
 
-
+When finished driving, stop the "python manage.py drive" using __Contole + C__. 
 
 ***
 
