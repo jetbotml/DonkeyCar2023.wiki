@@ -13,13 +13,18 @@ Use a something like the Raspberry Pi box.
     cd ~/mycar
     python manage.py drive
 
-This script will start the drive loop in your car which includes a part that is a web server for you to control your car. You can now control your car from a web browser at the 
+This script will start the drive loop in your car which includes a part that is a web server for you to control your car. You can now control your car from a web browser at the URL: <your car's hostname.local>:8887
 
-URL: <your car's hostname.local>:8887
+There are 2 drive options
 
+1. Use the gamepad
+
+Start the web browser while the car is connected to the monitor. Select Gamepad and test turns and speed. May be best if the throttle is set to 50% to start practice driving. 
 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/9fad24cf-4d97-4969-bdde-b9f36b04af3d)
 
+
+2. Use the web browser joystick
 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/39e4581c-0b24-4cd6-a136-9e122521f308)
 
