@@ -6,7 +6,7 @@ Reference
 * https://www.waveshare.com/wiki/DonkeyCar_for_Pi-Setup_Raspberry_Pi
 
 __NOTE__  
-For this event, we are using DonkeyCar 3.1 from Waveshare's branch. 
+For this event, we are using DonkeyCar 3.1 from Waveshare's branch at https://github.com/waveshare/donkeycar
 
 ***
 
