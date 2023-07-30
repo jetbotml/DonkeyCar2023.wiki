@@ -1,8 +1,14 @@
 Welcome to the DonkeyCar2023 wiki!
 
+Reference
+
 * http://docs.donkeycar.com/guide/robot_sbc/setup_raspberry_pi/
 * https://www.waveshare.com/wiki/DonkeyCar_for_Pi-Setup_Raspberry_Pi
 
+
+***
+
+Deep Learning Autopilot: http://docs.donkeycar.com/guide/train_autopilot/
 
 ***
 Event Steps
