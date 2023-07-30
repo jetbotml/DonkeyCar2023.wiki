@@ -19,18 +19,19 @@ There are 2 drive options
 
 1. Use the gamepad
 
-Start the web browser while the car is connected to the monitor. Select Gamepad and test turns and speed. May be best if the throttle is set to 50% to start practice driving. 
+Start the web browser while the car is connected to the monitor. 
 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/9fad24cf-4d97-4969-bdde-b9f36b04af3d)
 
+Select Gamepad and test turns and speed. May be best if the throttle is set to 50% to start practice driving. 
 
-2. Use the web browser joystick
+
 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/39e4581c-0b24-4cd6-a136-9e122521f308)
 
 
 
-
+2. Use the web browser joystick
 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/b46ce6c5-7b64-4ae9-9934-0f9a038c7658)
 
