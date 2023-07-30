@@ -15,6 +15,8 @@ Use a something like the Raspberry Pi box.
 
 This script will start the drive loop in your car which includes a part that is a web server for you to control your car. You can now control your car from a web browser at the URL: <your car's hostname.local>:8887
 
+NOTE: the software starts there is a folder created under /mycar/data called tub_#_date to store the data for the session. The data is gathered when the throttle is engaged. Best practice is to stop the "python manage.py drive" using __Contole + C__ and restart to begin the training with a clean dataset. 
+
 There are 2 drive options
 
 1. Use the gamepad
@@ -23,11 +25,11 @@ Start the web browser while the car is connected to the monitor.
 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/9fad24cf-4d97-4969-bdde-b9f36b04af3d)
 
-Select Gamepad and test turns and speed. May be best if the throttle is set to 50% to start practice driving. 
-
-
+Select Gamepad and set the throttle to 50% to start practicing. Test turns and speed while the car is on the Pi box. 
 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/39e4581c-0b24-4cd6-a136-9e122521f308)
+
+
 
 
 
