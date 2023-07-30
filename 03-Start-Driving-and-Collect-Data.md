@@ -4,7 +4,7 @@ After you've calibrated your car you can start driving it.
 
 __Reminder - Make sure your car is off the ground to prevent a runaway situation.__
 
-Use a small box like the on the Raspberry Pi came in. 
+Use a something like the Raspberry Pi box. 
 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/b086c4f7-881f-45f1-83ca-51d6d277e8f8)
 
