@@ -19,7 +19,7 @@ NOTE: When the car is started, a folder created under /mycar/data called tub_#_d
 
 There are 2 drive options
 
-1. Use the gamepad
+## 1. Use the gamepad
 
 Start the web browser while the car is connected to the monitor. 
 
@@ -33,7 +33,7 @@ Select Gamepad and set the throttle to 50% to start practicing. Test turns and s
 
 
 
-2. Use the web browser joystick
+## 2. Use the web browser joystick
 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/b46ce6c5-7b64-4ae9-9934-0f9a038c7658)
 
