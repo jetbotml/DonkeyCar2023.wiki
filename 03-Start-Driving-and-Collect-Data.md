@@ -23,7 +23,7 @@ NOTE: When the car is started, a folder created under /mycar/data called tub_#_d
 
 ## 1. Use the gamepad (recommended) 
 
-Start the web browser while the car is connected to the monitor. 
+After starting the car, open a web browser from the Raspberry Pi desktop while the car is connected to the monitor. 
 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/9fad24cf-4d97-4969-bdde-b9f36b04af3d)
 
@@ -31,8 +31,7 @@ Select Gamepad and set the throttle to 50% to start practicing. Test turns and s
 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/39e4581c-0b24-4cd6-a136-9e122521f308)
 
-
-
+When you are ready to drive on the track, disconnect the monitor, place the car on the track and start driving. Start slow until you are comfortable handling the car.
 
 
 ## 2. Use the web browser joystick
