@@ -41,5 +41,6 @@ AWS CLI
     sudo pip3 install boto3
 
 Default user account on the Raspberry Pi
+
     user - pi
     pw - raspberry
