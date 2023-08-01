@@ -4,7 +4,7 @@ Use EC2 IP from event XXX.XXX.XXX.XXX
 
 **login to server**
 
-    ssh -i ~/piracer2023/PiRacer2023.pem ubuntu@XXX.XXX.XXX.XXX
+    ssh -i ~/dc2023atlp/DonkeyCar2023-08.pem ubuntu@3.91.50.29 ubuntu@XXX.XXX.XXX.XXX
 
 **Clean out data and models folders if needed**
 
