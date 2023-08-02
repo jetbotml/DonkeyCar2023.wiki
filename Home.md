@@ -20,7 +20,7 @@ Event Steps
 2. Calibrate Steering: https://github.com/jetbotml/DonkeyCar2023/wiki/2-Getting-Started-with-DonkeyCar-3.1
 > Key: Calibrate the front steering. The servo should be at the servo midpoint when the horn is attached and the center steering PWM must be half way between the left and right.
 3. Start Driving: https://github.com/jetbotml/DonkeyCar2023/wiki/3-Start-Driving-and-Collect-Data
-> Practice driving then delete the data and restart 
+> Practice driving then stop the program, delete the data/tub.. folders and restart with an empty data folder. Good training data is important. 
 4. Create Inference Model: https://github.com/jetbotml/DonkeyCar2023/wiki/4-Upload-Data-to-Create-Model
 5. Autopilot: https://github.com/jetbotml/DonkeyCar2023/wiki/5-Load-Model-and-Allow-PiRacer-to-Drive-Autonomously
 6. Repeat 2, 3 & 4 on New Track 
