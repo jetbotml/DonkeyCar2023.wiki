@@ -35,7 +35,7 @@ The center should be half way between the left and right.  example:
 
 > center will be 380
 
-To Do: In a terminal window enter the following
+In a terminal window enter the following
 
     cd ~/mycar
     donkey calibrate --channel 0 --bus=1
@@ -49,8 +49,6 @@ Once you have the numbers, edit the config.py and update the values you found.
 The throttle should be set correctly as below
 
 > ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/0f0d5dfe-9e5e-4c2b-aa85-30b908385bfc)
-
-
 
 ### Install OLED Display Service 
 
