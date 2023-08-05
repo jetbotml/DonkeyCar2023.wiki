@@ -1,6 +1,20 @@
-zip data folder and upload to AWS S3
+Data location is /home/pi/mycar/data. All tub folders in this directory will be used to create your model. Remove anything you don't want included. 
 
-Identify the folder (tub) you want to upload.
+Open a terminal window and run the upload_training_data_to_s3_bucket.py. The Python upload_training_data_to_s3_bucket.py will zip data folder including sub folders and upload the zip to AWS to create your model.
 
-    zip -r data_zip_name.zip folder_to_zip
-    aws s3 cp data_zip_name.zip s3://AWSBucketName
+    python3.8 ~/upload_training_data_to_s3_bucket.py
+
+The python code will return 
+1. your mac address
+1. your data zip file name
+1. your models zip file name
+1. progress bar waiting for model to be completed. (This should be less than 15 min)
+1. downloading message
+
+Once this is completed, you will need to unzip the the new zip file that was downloaded into your Models folder.  
+
+    cd ~/mycar/Models
+    unzip YourFileName.zip
+
+
+
