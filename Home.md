@@ -23,4 +23,4 @@ Event Steps
 > Key: Good training data is important. Practice driving then stop the program, delete the data/tub_ folders and restart the manage.py drive with an empty data folder.  
 4. Create Inference Model: https://github.com/jetbotml/DonkeyCar2023/wiki/4-Create-Inference-Model
 5. Load Model and Drive Autonomously: https://github.com/jetbotml/DonkeyCar2023/wiki/5-Load-Model-and-Drive-Autonomously
-6. Repeat 2, 3 & 4 on New Track 
+6. Repeat 3, 4 & 5 on a new track 
