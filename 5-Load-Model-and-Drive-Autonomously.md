@@ -31,4 +31,6 @@ NOTE: As soon as **Local Pilot** is selected the car will start autonomous drivi
 
 ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/e3c6ba30-d755-4a56-8320-75d77692356d)
 
-Faster autonomous model?  Use your working autonomous driving model to gather new data at a faster speed. Use Local Angle so the car steers while you provide faster throttle. 
+### Faster autonomous model?  
+
+Use your working autonomous driving model to gather new data at a faster speed. Use Local Angle so the car steers while you provide faster throttle. 
