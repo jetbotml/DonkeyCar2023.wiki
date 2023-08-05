@@ -28,6 +28,9 @@ Java 3.8.3 (run one at a time)
     sudo ./configure --enable-optimizations
     sudo make -j 4
     sudo make altinstall
+    sudo python3.8 -m pip install boto3
+    sudo python3.8 -m pip install tqdm
+
 
 Additional tools
 
