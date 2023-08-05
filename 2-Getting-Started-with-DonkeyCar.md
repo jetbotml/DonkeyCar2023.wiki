@@ -46,7 +46,7 @@ Once you have the numbers, edit the config.py and update the values you found.
 
     nano config.py
 
-The throttle should be set using your numbers for the steering
+The throttle should be set using your numbers for the steering. The throttle is already set correctly.
 
 > ![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/0f0d5dfe-9e5e-4c2b-aa85-30b908385bfc)
 
