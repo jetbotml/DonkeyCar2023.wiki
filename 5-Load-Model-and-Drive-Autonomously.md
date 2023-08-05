@@ -1,7 +1,7 @@
-## Start your car with the model (YourModelFileName.h5)
+## Start your car with the model
 
     cd ~/mycar
-    python manage.py drive --model ~/mycar/models/YourModelFileName.h5
+    python manage.py drive --model ~/mycar/models/mac_date_time.h5
 
 
 ## **Reminder** Start the car with the wheels off the ground
