@@ -6,7 +6,7 @@ Open a terminal window and run the upload_training_data_to_s3_bucket.py. The Pyt
 
 The python code will return 
 1. your mac address
-1. your data zip file name _mac_date_time.zip_
+1. your data zip file name **_mac_date_time.zip_**
 1. your models zip file name
 1. progress bar waiting for model to be completed. (This should be less than 15 min)
 1. downloading message
