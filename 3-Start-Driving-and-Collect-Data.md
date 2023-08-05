@@ -6,7 +6,7 @@ __Reminder - Make sure your car is off the ground to prevent a runaway situation
 
 Use a something like the Raspberry Pi box. 
 
-![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/b086c4f7-881f-45f1-83ca-51d6d277e8f8)
+![image](https://github.com/jetbotml/DonkeyCar2023/assets/66527036/1318be55-2a40-4d23-919e-722e062ea0ab)
 
 ### Start your car
 
