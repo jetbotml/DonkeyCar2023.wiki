@@ -6,7 +6,7 @@ Open a terminal window and run the upload_training_data_to_s3_bucket.py. The Pyt
 
 The python code will return 
 1. your mac address
-1. your data zip file name
+1. your data zip file name _mac_date_time.zip_
 1. your models zip file name
 1. progress bar waiting for model to be completed. (This should be less than 15 min)
 1. downloading message
@@ -14,7 +14,7 @@ The python code will return
 Once this is completed, you will need to unzip the the new zip file that was downloaded into your Models folder.  
 
     cd ~/mycar/Models
-    unzip YourFileName.zip
+    unzip mac_date_time.zip
 
 
 
