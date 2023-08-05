@@ -3,8 +3,6 @@ aws --version
 
 python --version
 
-history > CLIhistory.txt
-
 sudo piwiz
 
 
