@@ -17,7 +17,7 @@ AWS IAM
 1. Add Access Key: Command Line Interface (CLI)
 1. Download access key and secret
 
-`{
+> `{
     "Version": "2012-10-17",
     "Statement": [
         {
