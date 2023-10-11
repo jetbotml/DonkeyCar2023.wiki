@@ -21,6 +21,4 @@ AWS IAM
 1. Download access key and secret
 
 
-
-
 ### Key Pair for EC2 login
