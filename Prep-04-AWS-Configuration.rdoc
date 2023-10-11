@@ -22,7 +22,7 @@ AWS IAM
 
 
 
-(({    
+'''   
 
     "Statement": [
         {
@@ -46,7 +46,5 @@ AWS IAM
         }
     ]
 
-
-}))
-
+'''
 ### Key Pair for EC2 login
