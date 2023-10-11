@@ -23,7 +23,6 @@ AWS IAM
 
 
 '''   
-
     "Statement": [
         {
             "Effect": "Allow",
@@ -45,6 +44,7 @@ AWS IAM
             "Resource": "arn:aws:s3:::XXXXXXXXXXXXXXXXXX/*"
         }
     ]
-
 '''
+
+
 ### Key Pair for EC2 login
